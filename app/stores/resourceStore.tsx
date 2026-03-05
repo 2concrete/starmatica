@@ -13,7 +13,7 @@ export type Resources = {
 
 type ResourceStore = {
   resources: Resources;
-  gatherResource: (resource: keyof Resources, amount: number) => void;
+  changeResource: (resource: keyof Resources, amount: number) => void;
 };
 
 export const useResourceStore = create<ResourceStore>((set) => ({
@@ -22,7 +22,7 @@ export const useResourceStore = create<ResourceStore>((set) => ({
     coal: { name: "coal", amount: 0 },
     siliconDust: { name: "silicon dust", amount: 0 },
   },
-  gatherResource: (resource, amount) =>
+  changeResource: (resource, amount) =>
     set((state) => ({
       resources: {
         ...state.resources,

@@ -1,4 +1,7 @@
+"use client";
+
 import CraftingMenu from "./components/CraftingMenu";
+import InventoryMenu from "./components/InventoryMenu";
 import ResourceDisplay from "./components/ResourceDisplay";
 import ResourceNode from "./components/ResourceNode";
 
@@ -11,7 +14,10 @@ export default function Home() {
         <ResourceNode resource={"coal"} />
         <ResourceNode resource={"siliconDust"} />
       </div>
-      <CraftingMenu />
+      <div className="flex">
+        <CraftingMenu />
+        <InventoryMenu />
+      </div>
     </div>
   );
 }

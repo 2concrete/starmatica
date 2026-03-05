@@ -1,6 +1,6 @@
 "use client";
 
-import { useResourceStore } from "../stores/resourceStore";
+import { useResourceStore } from "../stores/ResourceStore";
 
 const ResourceDisplay = () => {
   const resources = useResourceStore((state) => state.resources);
